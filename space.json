@@ -1,0 +1,8 @@
+{
+  "description": "An NBA referee crew tendencies app showing tonight's officiating crews for each game with their foul rates, home-team whistle bias, pace and over/under tendencies, and how each crew has called the two teams before, in plain English for fans and bettors.",
+  "entry": "client/dist/index.html",
+  "name": "Ref Crew Tendencies",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ref-crew-tendencies"
+}

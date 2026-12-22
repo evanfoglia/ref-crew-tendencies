@@ -1,0 +1,22 @@
+# Dependencies and caches
+node_modules/
+.bun-cache/
+
+# Build output
+client/dist/
+server/dist/
+.space-build/
+.space-build-cloudflare/
+.space-build-cvm/
+*.tsbuildinfo
+client/.tsbuildinfo.client
+server/.tsbuildinfo.server
+
+# Runtime state — the artifact's database and harness/audit captures
+app.db
+app.db-shm
+app.db-wal
+blobs/
+.harness/
+audits/
+.xmds-icon
